@@ -57,6 +57,7 @@
   "header.overview": "Overview",
   "header.subMenu.arialLabel": "Submenu of {name}",
   "header.subMenu.closeButton": "Close submenu of {name}",
+  "linkBlock.newWindowHint": "(opens in new window)",
   "mediaBlock.playVideo": "Play video",
   "mediaGalleryBlock.ariaLabel": "Media gallery",
   "playPauseButton.pause": "Pause",
